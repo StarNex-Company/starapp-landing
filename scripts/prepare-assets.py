@@ -26,7 +26,8 @@ ASSETS = [
     ('Creator_using_smartphone_social_app_2K_20261009171353.jpg', 'creator-community', (700, 1400), 'width'),
     ('Flyer_01.png', 'flyer-global-stage', (1000,), 'longest'),
     ('Flyer_02.png', 'flyer-every-talent', (1000,), 'longest'),
-    ('Flyer_03.png', 'flyer-talents-shine', (1000,), 'longest'),
+    # Flyer_03 ('talents shine') is left out: it shows a $500 prize and store badges with no
+    # concept label (privacy and claims audit, 17 December 2026).
     ('Flyer_04.png', 'flyer-new-week', (1000,), 'longest'),
     ('Flyer_05.png', 'flyer-friday', (1000,), 'longest'),
     ('Flyer_07.png', 'flyer-coming-soon', (1000,), 'longest'),

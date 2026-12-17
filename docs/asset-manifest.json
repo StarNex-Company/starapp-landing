@@ -158,21 +158,6 @@
       ]
     },
     {
-      "source": "/Users/apple/Downloads/Flyer_03.png",
-      "sourceSha256": "2d6ea8f178572ffd4a9e36afaf80d0675e1fb6c486354adcd19761bfdc3ea661",
-      "sourceWidth": 1254,
-      "sourceHeight": 1254,
-      "name": "flyer-talents-shine",
-      "variants": [
-        {
-          "file": "/assets/flyer-talents-shine.webp",
-          "width": 1000,
-          "height": 1000,
-          "bytes": 82158
-        }
-      ]
-    },
-    {
       "source": "/Users/apple/Downloads/Flyer_04.png",
       "sourceSha256": "435a5d1f76a8b743eee2c9cca3e443b519f3f0ba213ce16f1b5ed00792c86d80",
       "sourceWidth": 1254,
